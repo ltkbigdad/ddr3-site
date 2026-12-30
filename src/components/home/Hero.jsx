@@ -5,6 +5,7 @@ import Button from '../common/Button';
 import WhatsAppButton from '../common/WhatsAppButton';
 import ImageSlot from '../common/ImageSlot';
 import { siteConfig } from '../../config/site';
+import Carousel from '../common/Carousel';
 
 // Único momento animado da página: as linhas se desenham e o texto sobe.
 // Estado final = visível; sem animação (prefers-reduced-motion) nada fica escondido.
@@ -36,6 +37,63 @@ const Grid = styled(Container)`
   .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
 `;
 
+const slides = [
+  {
+    src: '/assets/imagens/hero.jpeg',
+    alt: 'Imagem de tecnologia e desenvolvimento',
+    title: 'Soluções digitais e Assistência técinica',
+    subtitle: 'Unimos soluções digitais e suporte técnico para impulsionar negócios e facilitar seu dia a dia.',
+  },
+   {
+    src: '/assets/imagens/site.jpeg',
+    alt: 'Imagem de Criação de Sites',
+    title: 'Criação de Sites',
+    subtitle: 'Sites modernos, responsivos e personalizados para destacar sua marca e atrair novos clientes.',
+  },
+  {
+    src: '/assets/imagens/upgrade.jpeg',
+    alt: 'Imagem de Upgrades e Melhorias',
+    title: 'Upgrades e Melhorias',
+    subtitle: 'Atualize seu equipamento com componentes que proporcionam mais velocidade, desempenho e eficiência.',
+  },
+   {
+    src: '/assets/imagens/sistemas.jpeg',
+    alt: 'Imagem de Sistemas e Aplicações',
+    title: 'Sistemas e Aplicações',
+    subtitle: 'Soluções digitais sob medida para automatizar processos e simplificar o seu negócio.',
+  },
+  {
+    src: '/assets/imagens/montagem.jpeg',
+    alt: 'Imagem de Montagem de Computadores',
+    title: 'Montagem de Computadores',
+    subtitle: 'Montagem personalizada de computadores de acordo com suas necessidades e objetivos.',
+  },
+   {
+    src: '/assets/imagens/infraestrutura.jpeg',
+    alt: 'Imagem de Infraestrutura e Tecnologia',
+    title: 'Infraestrutura e Tecnologia',
+    subtitle: 'Configuração, integração e suporte tecnológico para manter sua estrutura funcionando com eficiência.',
+  },
+  {
+    src: '/assets/imagens/limpeza.jpeg',
+    alt: 'Imagem de Limpeza e Manutenção',
+    title: 'Limpeza e Manutenção',
+    subtitle: 'Cuidados preventivos e corretivos para prolongar a vida útil dos seus equipamentos e evitar problemas.',
+  },
+   {
+    src: '/assets/imagens/presenca.jpeg',
+    alt: 'Imagem de Presença Digital',
+    title: 'Presença Digital',
+    subtitle: 'Fortaleça sua marca na internet com estratégias para aumentar sua visibilidade e alcançar mais pessoas.',
+  },
+   {
+    src: '/assets/imagens/formatacao.jpeg',
+    alt: 'Imagem de Formatação e Software',
+    title: 'Formatação e Software',
+    subtitle: 'Instalação, configuração e otimização de sistemas e programas para garantir o melhor desempenho do seu computador.',
+  },
+];
+
 export default function Hero() {
   return (
     <Wrap>
@@ -54,12 +112,7 @@ export default function Hero() {
             <WhatsAppButton variant="outline" message="tecnica">Solicite assistência técnica</WhatsAppButton>
           </div>
         </div>
-        <ImageSlot
-          ratio="16 / 9"
-          src="/assets/imagens/hero.jpeg"
-          alt="Imagem de tecnologia e desenvolvimento"
-          label="Foto de demonstração: substitua por foto real"
-        />
+        <Carousel slides={slides} />
               </Grid>
     </Wrap>
   );
