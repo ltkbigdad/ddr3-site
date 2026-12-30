@@ -1,5 +1,6 @@
 import styled from 'styled-components';
 import ImageSlot from '../common/ImageSlot';
+import Button from '../common/Button';
 
 const Card = styled.article`
   border: 1px solid ${({ theme }) => theme.colors.gray300}; border-radius: ${({ theme }) => theme.radius.md};
@@ -23,6 +24,11 @@ export default function ProjectCard({ project, onOpen }) {
         <h3>{project.title}</h3>
         <div className="meta">{labels[project.category]}{date && ` · ${date}`}</div>
         <p>{project.description}</p>
+        {project.link && (
+          <Button href={project.link} variant="dark" aria-label={`Visitar o site ${project.title} (abre em nova aba)`}>
+            Visitar site
+          </Button>
+        )}
       </div>
     </Card>
   );

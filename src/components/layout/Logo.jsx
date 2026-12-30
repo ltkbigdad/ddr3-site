@@ -16,7 +16,7 @@ const Crop = styled(Link)`
 export default function Logo({ height = 56 }) {
   return (
     <Crop to="/" $h={height} aria-label={`${siteConfig.name} - página inicial`}>
-      <img src={siteConfig.logo} alt={siteConfig.name} width="1080" height="560" />
+      <img src={siteConfig.logoHorizontal} alt={siteConfig.name} width="1080" height="560" />
     </Crop>
   );
 }

@@ -1,6 +1,7 @@
 import { useEffect, useRef } from 'react';
 import { X } from 'lucide-react';
 import styled from 'styled-components';
+import Button from '../common/Button';
 
 const Backdrop = styled.div`
   position: fixed; inset: 0; z-index: 80; background: rgba(0,0,0,.85); display: grid; place-items: center; padding: 16px; overflow-y: auto;
@@ -35,6 +36,7 @@ export default function ProjectDialog({ project, onClose }) {
           {(project.images || []).map((img) => <img key={img.url} src={img.url} alt={img.alt || project.title} loading="lazy" />)}
         </div>
         {project.details && <p>{project.details}</p>}
+        {project.link && <Button href={project.link}>Visitar site</Button>}
       </Box>
     </Backdrop>
   );

@@ -55,7 +55,7 @@ export default function Hero() {
           </div>
         </div>
         <ImageSlot
-          ratio="4 / 3"
+          ratio="16 / 9"
           src="/assets/imagens/hero.jpeg"
           alt="Imagem de tecnologia e desenvolvimento"
           label="Foto de demonstração: substitua por foto real"

@@ -6,6 +6,7 @@ export const siteConfig = {
   slogan: 'Tecnologia que conecta pessoas, negócios e soluções.',
   url: import.meta.env.VITE_SITE_URL || 'https://ddr3soluctions.com.br',
   logo: '/assets/logo-ddr3.svg',
+  logoHorizontal: '/assets/logo-ddr3-horizontal.svg',
   email: 'ddr3soluctions@gmail.com',
   whatsapp: {
     // formato: 55 + DDD + número, somente dígitos

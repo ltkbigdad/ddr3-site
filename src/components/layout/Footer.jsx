@@ -32,7 +32,7 @@ export default function Footer() {
       <Container>
         <Grid>
           <div>
-            <Logo height={72} />
+            <Logo height={56} />
             <p style={{ marginTop: 16 }}>{siteConfig.slogan}</p>
           </div>
           <nav aria-label="Rodapé">
