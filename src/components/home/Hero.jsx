@@ -54,8 +54,13 @@ export default function Hero() {
             <WhatsAppButton variant="outline" message="tecnica">Solicite assistência técnica</WhatsAppButton>
           </div>
         </div>
-        <ImageSlot ratio="4 / 3" alt="Imagem de tecnologia e desenvolvimento" label="Foto de demonstração: substitua por foto real" />
-      </Grid>
+        <ImageSlot
+          ratio="4 / 3"
+          src="/assets/imagens/hero.jpeg"
+          alt="Imagem de tecnologia e desenvolvimento"
+          label="Foto de demonstração: substitua por foto real"
+        />
+              </Grid>
     </Wrap>
   );
 }

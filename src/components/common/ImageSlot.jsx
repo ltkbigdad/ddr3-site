@@ -8,7 +8,7 @@ const Box = styled.div`
   border-radius: ${({ theme }) => theme.radius.md};
   overflow: hidden;
   background: ${({ theme }) => theme.colors.gray700};
-  img { width: 100%; height: 100%; object-fit: cover; }
+  img { width: 100%; height: 100%; /*object-fit: cover;*/ }
 `;
 
 const Placeholder = styled.div`
